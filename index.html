@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Samsung Sales Dashboard</title>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Samsung Sales Dashboard</h1>
+  <p>Executive Summary | Sales Performance</p>
+
+  <!-- ================= KPI SECTION ================= -->
+  <h2>Key Performance Indicators</h2>
+
+  <div class="kpi-container">
+    <div class="kpi-card">
+      <h3>Total Revenue</h3>
+      <p id="totalRevenue">-</p>
+    </div>
+
+    <div class="kpi-card">
+      <h3>Best Product</h3>
+      <p id="bestProduct">-</p>
+    </div>
+
+    <div class="kpi-card">
+      <h3>Best Category</h3>
+      <p id="bestCategory">-</p>
+    </div>
+
+    <div class="kpi-card">
+      <h3>Highest Sales Month</h3>
+      <p id="bestMonth">-</p>
+    </div>
+
+    <div class="kpi-card">
+      <h3>Avg Monthly Revenue</h3>
+      <p id="avgRevenue">-</p>
+    </div>
+  </div>
+  <!-- =============== END KPI SECTION =============== -->
+
+  <!-- ================= CHARTS ================= -->
+  <h2>Monthly Sales Trend</h2>
+  <canvas id="monthlyChart"></canvas>
+
+  <h2>Top 5 Products</h2>
+  <canvas id="topProductChart"></canvas>
+
+  <h2>Sales by Product Category</h2>
+  <canvas id="categoryChart"></canvas>
+
+  <!-- JS (HARUS PALING BAWAH) -->
+  <script src="app.js"></script>
+
+</body>
+</html>
